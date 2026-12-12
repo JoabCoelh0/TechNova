@@ -18,8 +18,8 @@ function Depoimentos() {
   const atual = depoimentos[slide];
 
   return (
-    <section className="depoimentos">
-      <dev className="content-depoimentos">
+    <section id="depoimentos" className="depoimentos">
+      <div className="content-depoimentos">
         <h2>
           O que nossos <span className="destaque">clientes</span> dizem
         </h2>
@@ -57,7 +57,7 @@ function Depoimentos() {
             />
           ))}
         </div>
-      </dev>
+      </div>
     </section>
   );
 }
