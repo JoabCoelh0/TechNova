@@ -2,12 +2,13 @@ footer{
     background-color: #0A1128;
     color: #fff;
     text-align: center;
-    padding: 30px 250px;
+    padding: 30px 24px;
     width: 100%;
 }
 
 footer .footer-content{
     display: flex;
+    width: 100%;
     max-width: 1200px;
     margin: 0 auto;
     justify-content: space-between;
@@ -42,4 +43,23 @@ footer .footer-social a{
 
 footer .footer-social a:hover{
     color: #3b82f6;
+}
+
+@media (max-width: 600px) {
+    footer {
+        padding: 24px 16px;
+    }
+
+    footer .footer-content {
+        flex-direction: column;
+        gap: 14px;
+    }
+
+    footer .footer-logo {
+        justify-content: center;
+    }
+
+    footer p {
+        font-size: 0.9rem;
+    }
 }

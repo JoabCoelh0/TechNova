@@ -7,6 +7,7 @@
 }
 
 .sobre-mim-conteudo{
+    width: calc(100% - 48px);
     max-width: 1200px;
     margin: 0 auto;
     display: flex;
@@ -50,4 +51,45 @@
     height: 100%;
     object-fit: cover;
     border-radius: 25px;
+}
+
+@media (max-width: 760px) {
+    .sobre-mim {
+        padding: 40px 0;
+    }
+
+    .sobre-mim-conteudo {
+        width: calc(100% - 40px);
+        align-items: stretch;
+        flex-direction: column;
+        gap: 24px;
+    }
+
+    .sobre-mim-container,
+    .sobre-mim-image {
+        width: 100%;
+    }
+
+    .sobre-mim-texto {
+        width: 100%;
+        font-size: 1.1rem;
+    }
+
+    .sobre-mim-texto > p {
+        font-size: 1rem;
+    }
+
+    .sobre-mim-image {
+        height: clamp(200px, 55vw, 340px);
+    }
+}
+
+@media (max-width: 420px) {
+    .sobre-mim-conteudo {
+        width: calc(100% - 32px);
+    }
+
+    .sobre-mim-texto > h1 {
+        font-size: 2rem;
+    }
 }
