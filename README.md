@@ -1,16 +1,67 @@
-# React + Vite
+# TechNova
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Este é meu primeiro projeto desenvolvido com React. Criei a página da TechNova como exercício acadêmico, para praticar os conceitos que estou aprendendo e conhecer melhor o desenvolvimento de interfaces com essa tecnologia.
 
-Currently, two official plugins are available:
+O projeto apresenta uma página institucional fictícia de uma empresa de tecnologia, com seções de apresentação, serviços, depoimentos e contato. É um projeto de estudo e não representa um serviço comercial.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Tecnologias
 
-## React Compiler
+- React
+- Vite
+- JavaScript
+- CSS
+- React Icons
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Como executar
 
-## Expanding the Oxlint configuration
+Você precisa ter o [Node.js](https://nodejs.org/) instalado.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+1. Clone este repositório:
+
+   ```bash
+   git clone <URL_DO_REPOSITORIO>
+   ```
+
+2. Acesse a pasta do projeto:
+
+   ```bash
+   cd todo-front
+   ```
+
+3. Instale as dependências:
+
+   ```bash
+   npm install
+   ```
+
+4. Inicie o servidor de desenvolvimento:
+
+   ```bash
+   npm run dev
+   ```
+
+5. Abra no navegador o endereço exibido no terminal.
+
+## Scripts disponíveis
+
+- `npm run dev` — inicia o servidor local de desenvolvimento.
+- `npm run build` — gera a versão de produção na pasta `dist`.
+- `npm run preview` — permite visualizar localmente a versão gerada.
+- `npm run lint` — executa o Oxlint para verificar o código.
+
+## Estrutura do projeto
+
+```text
+src/
+├── components/   # Componentes reutilizáveis, como botões e navegação
+├── data/         # Dados usados nas seções
+├── pages/        # Seções que compõem a página principal
+├── style/        # Folhas de estilo das seções e componentes
+├── App.jsx       # Componente principal da aplicação
+└── main.jsx      # Ponto de entrada do React
+public/           # Imagens, ícones e outros arquivos estáticos
+```
+
+## Observação
+
+As informações e os dados apresentados na página são exemplos usados para fins de estudo. O projeto não possui integração com um serviço de backend.
