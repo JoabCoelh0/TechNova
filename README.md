@@ -19,7 +19,7 @@ Você precisa ter o [Node.js](https://nodejs.org/) instalado.
 1. Clone este repositório:
 
    ```bash
-   git clone <URL_DO_REPOSITORIO>
+   git clone https://github.com/JoabCoelh0/TechNova.git
    ```
 
 2. Acesse a pasta do projeto:
