@@ -9,6 +9,7 @@
 .content-depoimentos{
   display: flex;
   flex-direction: column;
+  width: 100%;
   max-width: 1200px;
   margin: 0 auto;
   padding: 0 20px;
@@ -112,4 +113,38 @@
 
 .dot.ativo {
   background: #3b82f6;
+}
+
+@media (max-width: 600px) {
+  .depoimentos {
+    padding: 40px 0;
+  }
+
+  .content-depoimentos {
+    padding: 0 16px;
+  }
+
+  .content-depoimentos > h2 {
+    font-size: 1.6rem;
+  }
+
+  .carrossel {
+    width: 100%;
+    gap: 8px;
+  }
+
+  .card {
+    min-width: 0;
+    padding: 18px 14px;
+  }
+
+  .texto {
+    font-size: 15px;
+  }
+
+  .seta {
+    width: 34px;
+    height: 34px;
+    flex-shrink: 0;
+  }
 }
