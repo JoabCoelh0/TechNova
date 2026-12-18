@@ -4,7 +4,7 @@ import Botao from "../components/Botao";
 import SaibaMais from "../components/BotaoSaibaMais";
 import Navegacao from "../components/Navegacao";
 import BarraDestaques from "./barra-destaques";
-import SobreMim from "./secao-sobre-mim";
+import SobreMim from "./Secao-sobre-mim";
 import SecaoServicos from "./Secao-servicos";
 import Depoimentos from "./Secao-depoimentos"
 import Contato from "./Secao-contato";

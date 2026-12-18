@@ -14,7 +14,7 @@ O projeto apresenta uma página institucional fictícia de uma empresa de tecnol
 
 ## Como executar
 
-Você precisa ter o [Node.js](https://nodejs.org/) instalado.
+Você precisa ter o [Node.js](https://nodejs.org/) instalado na versão 20.19+ ou 22.12+. O Vite e o Oxlint usados neste projeto exigem uma dessas versões modernas do Node.js.
 
 1. Clone este repositório:
 
@@ -25,13 +25,13 @@ Você precisa ter o [Node.js](https://nodejs.org/) instalado.
 2. Acesse a pasta do projeto:
 
    ```bash
-   cd todo-front
+   cd TechNova
    ```
 
 3. Instale as dependências:
 
    ```bash
-   npm install
+   npm ci
    ```
 
 4. Inicie o servidor de desenvolvimento:
