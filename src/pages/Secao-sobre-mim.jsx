@@ -3,7 +3,7 @@ import Botao from "../components/Botao";
 
 function SobreMim(){
     return(
-        <div className="sobre-mim">
+        <div id="sobre" className="sobre-mim">
 
             <div className="sobre-mim-conteudo">   
             

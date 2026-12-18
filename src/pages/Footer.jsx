@@ -14,19 +14,19 @@ function Footer() {
             <p>© 2026 - Todos os direitos reservados</p>
 
             <div className="footer-social">
-                <a href="https://www.linkedin.com/in/joab-costa/" target="_blank" rel="noopener noreferrer">
+                <a href="https://www.linkedin.com/in/joabcoelho01/" target="_blank" rel="noopener noreferrer">
                     <FaLinkedin size={24} />
                 </a>
 
-                <a href="https://www.linkedin.com/in/joab-costa/" target="_blank" rel="noopener noreferrer">
+                <a href="https://www.linkedin.com/in/joabcoelho01/" target="_blank" rel="noopener noreferrer">
                     <FaGithubSquare size={24} />
                 </a>
 
-                <a href="https://www.linkedin.com/in/joab-costa/" target="_blank" rel="noopener noreferrer">
+                <a href="https://www.linkedin.com/in/joabcoelho01/" target="_blank" rel="noopener noreferrer">
                     <AiFillInstagram size={24} />
                 </a>
 
-                <a href="https://www.linkedin.com/in/joab-costa/" target="_blank" rel="noopener noreferrer">
+                <a href="https://www.linkedin.com/in/joabcoelho01/" target="_blank" rel="noopener noreferrer">
                     <FaYoutube size={24} />
                 </a>    
                 

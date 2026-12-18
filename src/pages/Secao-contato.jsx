@@ -5,7 +5,7 @@ import Botao from "../components/Botao"; // Importando o componente Botão
 
 function Contato() {
     return (
-        <div className="container-contato">
+        <div id="contato" className="container-contato">
             <div className="section-contato">
 
                 <div className="content-contato">

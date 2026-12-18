@@ -10,7 +10,7 @@ function SecaoServicos() {
 
     return (
 
-        <div className="container-servicos">
+        <div id="servicos" className="container-servicos">
             <div className="content-servicos">
 
                 <div title="Serviços" className="titulo-servicos" >
